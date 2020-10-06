@@ -17,3 +17,4 @@
 <img src="https://i.imgur.com/kVcoxTl.png" width=600/>
 
 * This process is recommended whenever a person uses the `Merge` operation that might join UV islands as well.
+* To fix visible seams that may occur at split seams, look into custom split normals (no wiki page as of now).
