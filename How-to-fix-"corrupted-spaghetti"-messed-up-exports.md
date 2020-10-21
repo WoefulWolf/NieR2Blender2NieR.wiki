@@ -9,5 +9,6 @@ Or it has a similar floating edge.<br>
 ## How to fix:
 To fix the issue, simply delete these geometry issues.
 Blender has some handy functions to help you find these vertices/edges. Here are some examples:<br>
+<img src="https://i.imgur.com/HC74uVx.png" width=700px></img> <br>
 <img src="https://i.imgur.com/EMSabPo.png" width=700px></img> <br>
 <img src="https://i.imgur.com/w6ucKEm.png" width=700px></img>
