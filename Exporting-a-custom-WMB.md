@@ -7,3 +7,5 @@
 
 ### 4. After your .wmb is successfully exported, you will have to pack it into a DTT file (see the specific page on this).
 - If you're adding modified textures read up on the "Textures on Models / WTP & WTA" section first before packing your DTT.
+
+(Thank you DevolasRevenge)
