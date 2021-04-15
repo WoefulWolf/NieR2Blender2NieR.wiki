@@ -15,4 +15,15 @@
 - If your image has transparent parts, export the .dds in DXT3 or DXT5 (as seen in the export menu).
 - If your image doesn't have transparent parts, export the .dds in DXT1 (this is to save space, it isn't required).
 
+### 9. To the left of the texture_path directory you will see texture_identifier and identifiers that go with each texture
+- You will notice that any texture_identifier that shares the exact same number will also change when you modify the texture_path (matching identifiers share the same texture).
+- Identifier editing should only be required for extra or custom added shaders.
+- It's recommended to slightly modify the numbers when you change textures so you accidentally don't change the textures somewhere else as well.
+    - Just make sure that it's 8 HEX characters long (0-9, a-f).
+### 10. Replace your desired textures to appropriate mapping (ex. albedo, mask map, normal).
+- PLEASE read about mask maps in the "Mask Map" section.
+### 11. Once you have replaced textures, choose Sync Identifiers in Materials, then Export WTP and then Export WTA.
+- Make sure to give them the same names as the original model's (e.g. pl000d.wta & pl000d.wtp).
+### 12. To compile the .DAT, repeat the same actions from "[Exporting/Compiling/Packing the DTT](https://github.com/WoefulWolf/Blender2NieR/wiki/Exporting-Compiling-Packing-the-DTT)", but instead place/replace the .wtp & .wta files in `/nier2blender_extracted/######.dat/`
+
 (Thank you DevolasRevenge)
