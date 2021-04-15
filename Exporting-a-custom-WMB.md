@@ -5,7 +5,7 @@
 - (Don't be discouraged!)
 ### 2. When you are done with your modifications, you may export the .wmb file with `File > Export > WMB File for NieR:Automata (.wmb)`.
 
-### 4. After your .wmb is successfully exported, you will have to pack it into a DTT file (see the specific page on this).
+### 4. After your .wmb is successfully exported, you will have to pack it into a DTT file (see the [specific page](https://github.com/WoefulWolf/Blender2NieR/wiki/Exporting-Compiling-Packing-the-DTT) on this).
 - If you're adding modified textures read up on the "Textures on Models / WTP & WTA" section first before packing your DTT.
 
 (Thank you DevolasRevenge)
